@@ -1,0 +1,9 @@
+TEST LOGS:
+INFO     root:test_inventory.py:13 Assert: check that the app logo is visible
+INFO     root:test_inventory.py:17 Assert: check that the side drawer menu is visible
+INFO     root:test_inventory.py:21 Assert: check that '/inventory.html' is in https://www.saucedemo.com/inventory.html
+INFO     root:test_inventory.py:25 Assert: check that inventory title is 'Products' -> 'Products'
+INFO     root:test_inventory.py:29 Assert: check that there are items in the inventory list
+INFO     root:test_inventory.py:33 Assert: check that the inventory list is visible
+INFO     root:test_inventory.py:37 Assert: check that the first item's price is '$29.99' -> '$29.99'
+INFO     root:test_inventory.py:40 Assert: check that the first item's name is 'Sauce Labs Backpack' -> 'Sauce Labs Backpack'

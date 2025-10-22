@@ -1,0 +1,6 @@
+TEST LOGS:
+INFO     root:test_login.py:8 Open login page
+INFO     root:test_login.py:11 Logging in with standard_user
+INFO     root:test_login.py:14 Assert: check that '/inventory.html' is in https://www.saucedemo.com/inventory.html
+INFO     root:test_login.py:18 Assert: title contains 'Swag Labs' -> 'Swag Labs'
+INFO     root:test_login.py:22 Assert: title contains 'Products' -> 'Products'

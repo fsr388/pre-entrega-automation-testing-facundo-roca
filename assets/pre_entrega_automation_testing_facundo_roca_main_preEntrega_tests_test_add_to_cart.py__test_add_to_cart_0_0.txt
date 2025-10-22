@@ -1,0 +1,6 @@
+TEST LOGS:
+INFO     root:test_add_to_cart.py:15 Number of items in inventory: 6
+INFO     root:test_add_to_cart.py:18 Clicking the 'Add to cart' button
+INFO     root:test_add_to_cart.py:23 Clicked the shopping cart button
+INFO     root:test_add_to_cart.py:27 Number in shopping cart badge: 1
+INFO     root:test_add_to_cart.py:30 Verifying that an item exists in the shopping cart
